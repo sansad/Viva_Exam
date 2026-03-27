@@ -86,7 +86,7 @@ elif st.session_state.viva_started and not st.session_state.viva_completed:
         user_answers = []
         for i, q in enumerate(st.session_state.questions):
             st.write(f"**Q{i+1}: {q['question']}**")
-            ans = st.radio("Select an option:", q['options'], key=f"q{i}", label_visibility="collapsed")
+            ans = st.radio("Select an option:", q['options'], key=f"q{i}", index=None, label_visibility="collapsed")
             user_answers.append(ans)
         
         submitted = st.form_submit_button("Submit Final Viva")
